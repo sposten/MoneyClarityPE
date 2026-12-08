@@ -1690,6 +1690,7 @@ Jordan sketches the hub-and-spoke design from §17 and maps every existing accou
 | Hometown CU checking and savings | Close; move \$43.00 to Northside |
 | Summit rewards card | Everyday card for groceries and gas; autopay **statement balance in full** |
 | Summit store card | Paid down on a schedule, then kept open for credit history (Jordan reads the Personal Finance guide's credit chapter to decide) |
+| Federal student loans | Keep; autopay moved to Bills checking |
 | Old 401(k) | Direct rollover into the ACME plan (paperwork started) |
 
 Jordan opens the second checking account at Big National (free, same login, instant transfers) **before** freezing ChexSystems, so the freeze doesn't get in the way.
@@ -1698,11 +1699,11 @@ The math for the bills account: rent \$1,325 + electric about \$110 + phone \$55
 
 #### Day 17: Autopay and the Bill Calendar
 
-Jordan builds the bill calendar from §18 and moves every bill's autopay to the bills account. Because Summit agreed to the 17th and the phone carrier to the 5th, the new calendar has no late-month crunch (Figure 7 is Jordan's calendar). Alerts go on everywhere: low balance at \$200 on both checking accounts, any card charge over \$100, "payment due in 3 days," and new-device logins.
+Jordan builds the bill calendar from §18 and moves every bill's autopay to the bills account. After moving electric and phone to the 5th, Summit and the student loan to the 17th, and car insurance to the 20th, the new calendar has no late-month crunch (Figure 7 is Jordan's calendar). Alerts go on everywhere: low balance at \$200 on both checking accounts, any card charge over \$100, "payment due in 3 days," and new-device logins.
 
-#### Days 18–19: Closing the Credit Union
+#### Days 18–19: Closing Extra Accounts
 
-Following the §19 checklist: Jordan downloads a year of statements, confirms nothing deposits into or pays out of the credit union except the \$5 fee, moves the money, and asks the credit union to close both accounts with written confirmation. The register gets two "closed" dates.
+Following the §19 checklist: Jordan downloads a year of statements from Hometown Credit Union, confirms nothing deposits into or pays out of it except the \$5 fee, moves the \$43.00 to Northside, and asks the credit union to close both accounts with written confirmation. Jordan also moves the \$212.40 from Big National savings to Northside and closes that savings account. The register gets three "closed" dates.
 
 #### Days 20–21: Locking the Doors
 
@@ -1714,7 +1715,7 @@ Following §23 and §24, in one long evening:
 4. **Freezes** at Equifax, Experian, TransUnion and ChexSystems, each PIN or login saved in the password manager with a note: "thaw here before applying for credit."
 5. **IRS IP PIN** requested in the IRS Online Account.
 
-**End of Week 3:** six accounts are doing jobs on purpose, every bill autopays from an account that always has money for it, and Jordan's identity is locked.
+**End of Week 3:** seven accounts are doing jobs on purpose, every bill autopays from an account that always has money for it, and Jordan's identity is locked.
 
 > **Try It Yourself (10 mins):** Add up your own monthly fixed bills, divide by the number of paychecks you get per month, and round up. That's your per-paycheck transfer to a bills account, whether or not you open one yet.
 
@@ -1774,9 +1775,9 @@ On Day 29, Jordan does a first **monthly close** (the full routine is in §34):
 
 | Measure | Day 0 | Day 30 |
 | :--- | :--- | :--- |
-| Accounts / institutions | 9 at 6 (and no current-employer 401(k)) | 7 at 5 (credit union closed, old 401(k) rolling into the ACME plan, bills account added) |
-| Fires | 5, plus 31 unopened letters | 0 |
-| Subscriptions | 14, \$167.82/month plus one yearly | 6, \$82.97/month plus one yearly |
+| Accounts / institutions | 9 at 6 (and no current-employer 401(k)) | 7 at 5 (credit union and Big National savings closed, old 401(k) rolling into the ACME plan, bills account added) |
+| Fires | 5 (from 31 ACT items and a shoebox of mail, ~1/3 unopened) | 0 |
+| Subscriptions | 14 total (12 billing at \$167.82/month, 1 paused, 1 yearly) | 6 total (5 at \$82.97/month, 1 yearly) |
 | Fees and interest | \$195.77 over six months | \$0 in December; \$66 refunded |
 | Money recovered | n/a | \$66 in fee refunds, \$150 deposit credit, \$63.40 unclaimed property |
 | Security | Reused passwords, text codes, no freezes | Password manager, passkeys on email, four freezes, IP PIN |
@@ -1787,7 +1788,7 @@ On Day 29, Jordan does a first **monthly close** (the full routine is in §34):
 
 The most important change doesn't fit in the table. On Day 0, Jordan's money was a source of background dread. On Day 30, it's a system that runs itself, with a fifteen-minute check every Sunday to make sure it's still running. Jordan didn't earn more, learn complicated finance or give up anything that mattered. Jordan just found everything, dealt with what was urgent, and built simple plumbing.
 
-Next steps for Jordan, all in Part 6: keep the weekly routine going (§34), set up the side-gig tax set-aside properly (§36), have the "money talk" with Priya about shared household costs (§37), and build the "if something happens to me" file (§38). And then, with the fog gone, open the Personal Finance guide to decide what to do with that \$694 left over each month.
+Next steps for Jordan, all in Part 6: keep the weekly routine going (§34), set up the side-gig tax set-aside properly (§36), have the "money talk" with Priya about shared household costs (§37), and build the "if something happens to me" file (§38). And then, with the fog gone, open the Personal Finance guide to decide what to do with that \$694.60 left over in November (plus the ~\$85/month saved on subscriptions).
 
 > **Try It Yourself (10 mins):** Re-score yourself on the six "done" statements from §3. Compare it with your Day 0 score. Whatever moved, write down the one action that moved it most. That's your evidence that the method works for you.
 
