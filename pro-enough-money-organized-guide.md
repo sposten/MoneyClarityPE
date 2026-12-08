@@ -1200,7 +1200,7 @@ When Intuit shut down Mint in March 2024, users scattered across several apps. T
 | **Copilot Money** | Polished app with automatic categorization (Apple-first) | Roughly \$95/year |
 | **Quicken Simplifi** | Spending plan and tracking from the Quicken family | A few dollars a month, often discounted the first year |
 | **Empower Personal Dashboard** (formerly Personal Capital) | Free net-worth and investment tracking; the company also sells advisory services | Free dashboard |
-| **Tiller** | Bank transactions fed daily into your own Google Sheets or Excel spreadsheet | About \$79/year |
+| **Tiller** | Bank transactions fed daily into your own Google Sheets or Excel spreadsheet | About \$99/year |
 | **Rocket Money** | Subscription finding and cancellation help, plus budgeting | Free tier; paid tiers for more features |
 
 *(Your bank's own app often has free spending categories and alerts, too, and may be all you need.)*
