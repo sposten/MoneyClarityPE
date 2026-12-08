@@ -90,9 +90,9 @@ def fig_heat():
     ax.set_xlabel("How soon it bites")
     ax.set_ylabel("How bad if ignored")
     ax.text(0.15, 5.15, "DO TODAY", color=RED, weight="bold", fontsize=10)
-    ax.text(5.15, 5.15, "THIS WEEK", color=AMBER, weight="bold", fontsize=10)
+    ax.text(5.15, 5.15, "THIS WEEK / MONTH", color=AMBER, weight="bold", fontsize=10)
     ax.text(0.15, 0.15, "THIS WEEK", color=AMBER, weight="bold", fontsize=10)
-    ax.text(5.15, 0.15, "THIS MONTH", color=MUTED, weight="bold", fontsize=10)
+    ax.text(5.15, 0.15, "LATER / WHEN BUILT", color=MUTED, weight="bold", fontsize=10)
     save(fig, "fig02_fire_heat_map.svg")
 
 
