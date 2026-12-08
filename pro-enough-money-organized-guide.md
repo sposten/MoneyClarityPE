@@ -2210,7 +2210,7 @@ You stopped doing the weekly check two months ago. The inbox is full again.
 A text says your card was used, an email says your password changed, or you see a charge you don't recognize.
 
 - **Don't use links or numbers from the message.** Open the bank's app yourself or call the number on your card.
-- **If it's real fraud**: lock or cancel the card, dispute the charges, and change passwords starting with email. Card fraud liability is generally limited by federal law, and quick reporting matters for debit cards.
+- **If it's real fraud**: lock or cancel the card, dispute the charges, and change passwords starting with email. Federal law caps unauthorized **credit card** liability at \$50 (Regulation Z; \$0 if only the card number was stolen), while **debit card** liability under Regulation E escalates with delay: up to \$50 if you report a lost or stolen card within **2 business days**, up to \$500 after 2 business days, and potentially unlimited for later unauthorized transfers if you don't report unauthorized charges within **60 days** of your statement.
 - **If someone opened an account in your name**: follow the IdentityTheft.gov plan (§24), and make sure your freezes are still on.
 - **If you gave someone a code or a password**: change that password immediately, sign out of all sessions, and call the company. Then tell yourself what everyone who's been scammed needs to hear: these scams are professionally designed to fool smart people, and you are not alone.
 
