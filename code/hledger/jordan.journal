@@ -13,4 +13,4 @@
     liabilities:student-loan          $-18,940.00
     equity:opening-balances
 
-; Bank transactions are added from the CSV with:  hledger import bignational_checking.csv.rules
+; Bank transactions are added from the CSVs with:  hledger -f jordan.journal import bignational_checking.csv.rules summit_card.csv.rules
