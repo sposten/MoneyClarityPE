@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="393.84pt" height="247.248pt" viewBox="0 0 393.84 247.248" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-08T18:03:18.799650</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 247.248 
+L 393.84 247.248 
+L 393.84 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 13.27104 142.5429 
+L 84.60576 142.5429 
+Q 87.64128 142.5429 87.64128 139.6323 
+L 87.64128 107.6157 
+Q 87.64128 104.7051 84.60576 104.7051 
+L 13.27104 104.7051 
+Q 10.23552 104.7051 10.23552 107.6157 
+L 10.23552 139.6323 
+Q 10.23552 142.5429 13.27104 142.5429 
+z
+" clip-path="url(#p6e3ccad8e1)" style="fill: #f0fdf4; stroke: #16a34a; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 134.69184 149.8194 
+L 221.20416 149.8194 
+Q 224.23968 149.8194 224.23968 146.9088 
+L 224.23968 100.3392 
+Q 224.23968 97.4286 221.20416 97.4286 
+L 134.69184 97.4286 
+Q 131.65632 97.4286 131.65632 100.3392 
+L 131.65632 146.9088 
+Q 131.65632 149.8194 134.69184 149.8194 
+z
+" clip-path="url(#p6e3ccad8e1)" style="fill: #eff6ff; stroke: #2563eb; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 282.67344 66.13965 
+L 380.56896 66.13965 
+Q 383.60448 66.13965 383.60448 63.22905 
+L 383.60448 23.93595 
+Q 383.60448 21.02535 380.56896 21.02535 
+L 282.67344 21.02535 
+Q 279.63792 21.02535 279.63792 23.93595 
+L 279.63792 63.22905 
+Q 279.63792 66.13965 282.67344 66.13965 
+z
+" clip-path="url(#p6e3ccad8e1)" style="fill: #eff6ff; stroke: #2563eb; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 282.67344 146.18115 
+L 380.56896 146.18115 
+Q 383.60448 146.18115 383.60448 143.27055 
+L 383.60448 103.97745 
+Q 383.60448 101.06685 380.56896 101.06685 
+L 282.67344 101.06685 
+Q 279.63792 101.06685 279.63792 103.97745 
+L 279.63792 143.27055 
+Q 279.63792 146.18115 282.67344 146.18115 
+z
+" clip-path="url(#p6e3ccad8e1)" style="fill: #f0fdf4; stroke: #16a34a; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 282.67344 226.22265 
+L 380.56896 226.22265 
+Q 383.60448 226.22265 383.60448 223.31205 
+L 383.60448 184.01895 
+Q 383.60448 181.10835 380.56896 181.10835 
+L 282.67344 181.10835 
+Q 279.63792 181.10835 279.63792 184.01895 
+L 279.63792 223.31205 
+Q 279.63792 226.22265 282.67344 226.22265 
+z
+" clip-path="url(#p6e3ccad8e1)" style="fill: #fffbeb; stroke: #d97706; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 10px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(24.761838 119.94109)">Paychecks</text>
+    <text style="font-size: 10px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(12.529806 133.33191)">and side income</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(166.573547 114.26485)">HUB</text>
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(155.191711 126.281813)">checking</text>
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(126.895852 139.36026)">(everyday spending)</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 9.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(298.616122 34.233721)">BILLS checking</text>
+    <text style="font-size: 9.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(292.285263 46.284805)">rent, utilities, loans</text>
+    <text style="font-size: 9.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(289.908778 57.825264)">(autopay lives here)</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 9.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(310.853309 115.226705)">SAVINGS</text>
+    <text style="font-size: 9.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(293.468309 126.028688)">emergency fund +</text>
+    <text style="font-size: 9.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(303.897528 137.826686)">sinking funds</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 9.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(299.244755 195.279338)">CREDIT CARD</text>
+    <text style="font-size: 9.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(292.543544 205.824523)">autopay statement</text>
+    <text style="font-size: 9.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(302.575692 218.830803)">balance in full</text>
+   </g>
+   <g id="patch_7">
+    <path d="M 88.880574 123.624 
+Q 109.647473 123.624 128.625517 123.624 
+" style="fill: none; stroke: #16a34a; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 124.225517 121.424 
+L 128.625517 123.624 
+L 124.225517 125.824 
+z
+" style="fill: #16a34a; stroke: #16a34a; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 224.833875 107.600622 
+Q 251.937927 78.146824 277.830665 50.009353 
+" style="fill: none; stroke: #2563eb; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 273.232357 51.75737 
+L 277.830665 50.009353 
+L 276.470094 54.73681 
+z
+" style="fill: #2563eb; stroke: #2563eb; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 225.478279 123.624 
+Q 251.936979 123.624 276.606825 123.624 
+" style="fill: none; stroke: #16a34a; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 272.206825 121.424 
+L 276.606825 123.624 
+L 272.206825 125.824 
+z
+" style="fill: #16a34a; stroke: #16a34a; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 224.792189 139.685906 
+Q 251.938635 170.921061 277.911633 200.806025 
+" style="fill: none; stroke: #d97706; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 276.685843 196.041842 
+L 277.911633 200.806025 
+L 273.364812 198.928147 
+z
+" style="fill: #d97706; stroke: #d97706; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8.8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #475569" transform="translate(209.673313 58.873703)">fixed amount</text>
+    <text style="font-size: 8.8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #475569" transform="translate(209.913938 67.231125)">each payday</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 8.8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #475569" x="251.9388" y="116.3475" transform="rotate(-0 251.9388 116.3475)">auto-transfer</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8.8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #475569" transform="translate(223.378113 184.002141)">pays card</text>
+    <text style="font-size: 8.8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #475569" transform="translate(232.18155 192.75075)">in full</text>
+   </g>
+   <g id="text_9">
+    <text style="font-style: italic; font-size: 9px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(91.426191 167.484621)">Keep a buffer here</text>
+    <text style="font-style: italic; font-size: 9px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(73.089394 176.378625)">(e.g. one week of spending)</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p6e3ccad8e1">
+   <rect x="7.2" y="7.2" width="379.44" height="232.848"/>
+  </clipPath>
+ </defs>
+</svg>

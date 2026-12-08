@@ -1,0 +1,16 @@
+; Jordan's money in plain text (all fictional). hledger 2.0 / Beancount-style double entry.
+; Opening balances come from the account register Jordan built in Week 1.
+
+2026-05-31 * Opening balances
+    assets:checking:bignational           $112.18
+    assets:savings:bignational            $212.40
+    assets:savings:northside            $1,040.00
+    assets:checking:hometown-cu            $38.00
+    assets:savings:hometown-cu              $5.00
+    assets:retirement:old-401k          $4,870.00
+    liabilities:summit-card            $-3,180.00
+    liabilities:summit-store-card        $-640.00
+    liabilities:student-loan          $-18,940.00
+    equity:opening-balances
+
+; Bank transactions are added from the CSV with:  hledger import bignational_checking.csv.rules

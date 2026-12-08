@@ -1,0 +1,36 @@
+# hledger CSV rules for Big National Bank checking exports (fictional bank)
+# Columns: Date,Description,Amount   e.g. 06/01/2026,ACME WIDGETS PAYROLL DIRECT DEP,1684.20
+source ../sample/bignational_checking.csv
+skip 1
+fields date, description, amount
+date-format %m/%d/%Y
+currency $
+account1 assets:checking:bignational
+
+# Default for anything no rule below catches
+account2 expenses:unknown
+
+if PAYROLL
+  account2 income:salary
+if PAYAPP TRANSFER FROM
+  account2 income:side-gig
+if RENT
+  account2 expenses:housing:rent
+if POWER & LIGHT
+  account2 expenses:utilities:electric
+if WIRELESS
+  account2 expenses:phone
+if STUDENT LOAN
+  account2 liabilities:student-loan
+if CARD SERVICES PAYMENT
+  account2 liabilities:summit-card
+if INSURANCE
+  account2 expenses:insurance:auto
+if ATM
+  account2 expenses:cash
+if OVERDRAFT FEE
+  account2 expenses:fees:bank
+if VET CLINIC
+  account2 expenses:pets
+if GYM
+  account2 expenses:subscriptions

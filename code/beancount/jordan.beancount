@@ -1,0 +1,38 @@
+; Jordan's first week of November 2026 in Beancount (all fictional).
+option "title" "Jordan's money (sample)"
+option "operating_currency" "USD"
+
+2026-05-31 open Assets:Checking:BigNational      USD
+2026-05-31 open Assets:Savings:Northside         USD
+2026-05-31 open Liabilities:SummitCard           USD
+2026-05-31 open Income:Salary                    USD
+2026-05-31 open Expenses:Housing:Rent            USD
+2026-05-31 open Expenses:Subscriptions           USD
+2026-05-31 open Expenses:Food:Groceries          USD
+2026-05-31 open Equity:Opening-Balances          USD
+
+2026-10-31 * "Opening balances from the account register"
+  Assets:Checking:BigNational     502.37 USD
+  Assets:Savings:Northside       1040.00 USD
+  Liabilities:SummitCard         -454.56 USD
+  Equity:Opening-Balances
+
+2026-11-01 * "ACME Widgets" "Paycheck"
+  Assets:Checking:BigNational    1684.20 USD
+  Income:Salary
+
+2026-11-02 * "Parkview Apartments" "November rent"
+  Expenses:Housing:Rent          1325.00 USD
+  Assets:Checking:BigNational
+
+2026-11-03 * "Streamflix" "Monthly plan"
+  Expenses:Subscriptions           17.99 USD
+  Liabilities:SummitCard
+
+2026-11-04 * "Freshway Market" "Groceries"
+  Expenses:Food:Groceries          61.42 USD
+  Liabilities:SummitCard
+
+; A balance assertion: "the bank says checking held this much at the start of Nov 5".
+; If an entry is missing or mistyped, bean-check fails loudly.
+2026-11-05 balance Assets:Checking:BigNational   861.57 USD

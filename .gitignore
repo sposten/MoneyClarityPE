@@ -1,0 +1,7 @@
+.DS_Store
+# hledger import state
+.latest.*
+__pycache__/
+*.pyc
+# never commit real bank exports
+all.csv

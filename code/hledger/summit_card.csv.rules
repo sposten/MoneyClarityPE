@@ -1,0 +1,22 @@
+# hledger CSV rules for Summit Card Services exports (fictional card issuer)
+# Columns: Transaction Date,Merchant,Debit,Credit   e.g. 2026-06-02,FRESHWAY MARKET #112,34.37,
+source ../sample/summit_card.csv
+skip 1
+fields date, description, amount-out, amount-in
+date-format %Y-%m-%d
+currency $
+account1 liabilities:summit-card
+account2 expenses:unknown
+
+if MARKET|GROCERY|VALUEMART
+  account2 expenses:food:groceries
+if TACO|NOODLE|BURGER|CAFE|PIZZA
+  account2 expenses:food:eating-out
+if FUEL|QUICKGAS
+  account2 expenses:car:gas
+if MARKETPLACE|DEPOT|APPAREL
+  account2 expenses:shopping
+if LATE FEE|INTEREST CHARGE
+  account2 expenses:fees:card
+if STREAM|MUSIC|STORAGE|DIGITAL|GAME|MEALKIT|APP|PLUS|MEMBER|VPN|BOOKS|RENEWAL
+  account2 expenses:subscriptions

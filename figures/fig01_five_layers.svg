@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="393.84pt" height="236.16pt" viewBox="0 0 393.84 236.16" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-08T18:03:18.761554</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 236.16 
+L 393.84 236.16 
+L 393.84 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 9.47664 222.521806 
+L 384.36336 222.521806 
+Q 387.39888 222.521806 387.39888 219.660387 
+L 387.39888 188.184774 
+Q 387.39888 185.323355 384.36336 185.323355 
+L 9.47664 185.323355 
+Q 6.44112 185.323355 6.44112 188.184774 
+L 6.44112 219.660387 
+Q 6.44112 222.521806 9.47664 222.521806 
+z
+" clip-path="url(#pa6a61116e6)" style="fill: #eff6ff; stroke: #2563eb; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 14.02992 180.315871 
+L 379.81008 180.315871 
+Q 382.8456 180.315871 382.8456 177.454452 
+L 382.8456 145.978839 
+Q 382.8456 143.117419 379.81008 143.117419 
+L 14.02992 143.117419 
+Q 10.9944 143.117419 10.9944 145.978839 
+L 10.9944 177.454452 
+Q 10.9944 180.315871 14.02992 180.315871 
+z
+" clip-path="url(#pa6a61116e6)" style="fill: #fef2f2; stroke: #dc2626; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 18.5832 138.109935 
+L 375.2568 138.109935 
+Q 378.29232 138.109935 378.29232 135.248516 
+L 378.29232 103.772903 
+Q 378.29232 100.911484 375.2568 100.911484 
+L 18.5832 100.911484 
+Q 15.54768 100.911484 15.54768 103.772903 
+L 15.54768 135.248516 
+Q 15.54768 138.109935 18.5832 138.109935 
+z
+" clip-path="url(#pa6a61116e6)" style="fill: #f0fdf4; stroke: #16a34a; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 23.13648 95.904 
+L 370.70352 95.904 
+Q 373.73904 95.904 373.73904 93.042581 
+L 373.73904 61.566968 
+Q 373.73904 58.705548 370.70352 58.705548 
+L 23.13648 58.705548 
+Q 20.10096 58.705548 20.10096 61.566968 
+L 20.10096 93.042581 
+Q 20.10096 95.904 23.13648 95.904 
+z
+" clip-path="url(#pa6a61116e6)" style="fill: #fffbeb; stroke: #d97706; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 27.68976 53.698065 
+L 366.15024 53.698065 
+Q 369.18576 53.698065 369.18576 50.836645 
+L 369.18576 19.361032 
+Q 369.18576 16.499613 366.15024 16.499613 
+L 27.68976 16.499613 
+Q 24.65424 16.499613 24.65424 19.361032 
+L 24.65424 50.836645 
+Q 24.65424 53.698065 27.68976 53.698065 
+z
+" clip-path="url(#pa6a61116e6)" style="fill: #f8fafc; stroke: #0f172a; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #2563eb" x="39.4524" y="207.130706" transform="rotate(-0 39.4524 207.130706)">1  Inventory</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #0f172a" x="143.7984" y="206.566331" transform="rotate(-0 143.7984 206.566331)">Know every account, debt, bill and login</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #dc2626" x="39.4524" y="164.90977" transform="rotate(-0 39.4524 164.90977)">2  Triage</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #0f172a" x="143.7984" y="164.617036" transform="rotate(-0 143.7984 164.617036)">Put out the fires: shutoffs, collectors, the IRS</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #16a34a" x="39.4524" y="122.703835" transform="rotate(-0 39.4524 122.703835)">3  Plumbing</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 10px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #0f172a" x="143.7984" y="122.15446" transform="rotate(-0 143.7984 122.15446)">Hub account, bill account, savings, safe autopay</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #d97706" x="39.4524" y="80.547587" transform="rotate(-0 39.4524 80.547587)">4  Paper and locks</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 10px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #0f172a" x="143.7984" y="79.948524" transform="rotate(-0 143.7984 79.948524)">One inbox, a filing scheme, freezes, 2FA</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #0f172a" x="39.4524" y="38.306964" transform="rotate(-0 39.4524 38.306964)">5  Rhythm</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 10px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #0f172a" x="143.7984" y="37.776964" transform="rotate(-0 143.7984 37.776964)">Weekly check, monthly close, annual money day</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pa6a61116e6">
+   <rect x="7.2" y="7.2" width="379.44" height="221.76"/>
+  </clipPath>
+ </defs>
+</svg>
