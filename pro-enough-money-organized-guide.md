@@ -1040,7 +1040,7 @@ The IRS's guidance is to keep records that support an item of income, deduction 
 
 | Situation | Keep records for |
 | :--- | :--- |
-| The usual case | **3 years** from the date you filed |
+| The usual case | **3 years** from the date you filed (or from the return's due date, if you filed early) |
 | You file a claim for a credit or refund after filing | 3 years from filing, or 2 years after you paid the tax, whichever is later |
 | You file a claim for a loss from worthless securities or a bad debt deduction | **7 years** |
 | You didn't report income you should have, and it's more than 25% of the gross income shown on your return | **6 years** |
@@ -2292,7 +2292,7 @@ Grouped by job. The section number tells you where the full story lives. Numbers
 
 | Document | Keep |
 | :--- | :--- |
-| Tax records, usual case | 3 years after filing |
+| Tax records, usual case | 3 years after filing (or the due date if filed early) |
 | Unreported income > 25% of gross | 6 years |
 | Worthless securities or bad debt claim | 7 years |
 | Employment tax records | 4 years |
