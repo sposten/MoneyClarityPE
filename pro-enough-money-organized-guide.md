@@ -2381,8 +2381,8 @@ Grouped by job. The section number tells you where the full story lives. Numbers
 - **AGI (Adjusted Gross Income):** Your total income minus certain adjustments; used for many tax thresholds.
 - **Alert:** A text, email or app notification your bank sends when something happens on an account.
 - **AnnualCreditReport.com:** The only official site for your free credit reports from Equifax, Experian and TransUnion.
-- **APR (Annual Percentage Rate):** The yearly interest rate on a loan or card, including some fees.
 - **Apple Legacy Contact:** An Apple account setting that lets a person you choose request access to your data after your death.
+- **APR (Annual Percentage Rate):** The yearly interest rate on a loan or card, including some fees.
 - **Authenticator app:** An app that generates short-lived sign-in codes for two-factor authentication.
 - **Authorized user:** Someone allowed to use another person's credit card without being responsible for the debt.
 - **Automatic renewal:** A subscription that renews and charges you unless you cancel.
@@ -2471,9 +2471,9 @@ Grouped by job. The section number tells you where the full story lives. Numbers
 
 - **Hard inquiry:** A credit check from an application for credit; one you didn't make is a red flag.
 - **Hardship plan:** A creditor's temporary arrangement (lower payment, lower rate, deferred payments) for customers in difficulty.
-- **Homebrew:** A package manager for macOS (and Linux) used in this guide to install hledger.
 - **Health care directive:** A legal document stating your medical wishes and who can make medical decisions for you.
 - **hledger:** Free, open-source plain-text accounting software with CSV import rules and reports.
+- **Homebrew:** A package manager for macOS (and Linux) used in this guide to install hledger.
 - **HSA / FSA (Health Savings Account / Flexible Spending Account):** Tax-advantaged accounts for medical costs.
 - **Hub account:** The checking account where income lands and everyday spending happens.
 - **HUD (Department of Housing and Urban Development):** The federal housing agency; approves housing counseling agencies.
@@ -2531,8 +2531,8 @@ Grouped by job. The section number tells you where the full story lives. Numbers
 
 - **Passkey:** A phishing-resistant replacement for passwords that uses cryptographic keys stored on your devices or password manager.
 - **Password manager:** An app that creates, stores and fills unique passwords for every account.
-- **Payment apps (PayPal, Venmo, Cash App):** Apps for sending money between people and businesses; some hold balances and may issue 1099-K forms.
 - **Payable-on-death (POD) / Transfer-on-death (TOD):** Beneficiary designations on bank (POD) and investment (TOD) accounts.
+- **Payment apps (PayPal, Venmo, Cash App):** Apps for sending money between people and businesses; some hold balances and may issue 1099-K forms.
 - **Period of limitations:** The time the IRS has to assess more tax (and you have to claim a refund); drives record-retention rules.
 - **Phishing:** Fake messages or sites designed to steal passwords, codes or money.
 - **Plain-text accounting:** Keeping financial records in ordinary text files processed by tools like hledger and Beancount.
