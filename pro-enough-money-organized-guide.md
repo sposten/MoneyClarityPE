@@ -1380,7 +1380,7 @@ September tells a story: a \$612 vet bill, \$85.06 in fees and interest, and a m
 The best feature of plain-text accounting is the **balance assertion**: a line that says "the bank says this account held exactly this much on this date." If an import is missing a transaction or a rule is wrong, the tool refuses to run and tells you where. In hledger you write it as `= $502.37` after an amount; in Beancount it's a `balance` directive. Here's the Beancount version with a deliberate typo, run with `uv` so nothing is installed permanently (Beancount 3.2.3 was current in December 2026; the file is `code/beancount/jordan.beancount`):
 
 ```text
-2026-11-05 balance Assets:Checking:BigNational   861.75 USD
+2026-11-05 balance Assets:Checking:BigNational   953.50 USD
 ```
 
 ```bash
@@ -1388,11 +1388,11 @@ uv run --no-project --with beancount bean-check jordan.beancount
 ```
 
 ```text
-jordan.beancount:38: Balance failed for 'Assets:Checking:BigNational':
-expected 861.75 USD != accumulated 861.57 USD (0.18 too little)
+jordan.beancount:52: Balance failed for 'Assets:Checking:BigNational':
+expected 953.50 USD != accumulated 953.32 USD (0.18 too little)
 ```
 
-Eighteen cents off, caught instantly. Fix the typo to `861.57` and `bean-check` prints nothing, which means everything balances. That's the monthly close (§34) in one command.
+Eighteen cents off, caught instantly. Fix the typo to `953.32` and `bean-check` prints nothing, which means everything balances. That's the monthly close (§34) in one command.
 
 > [!TIP]
 > **hledger or Beancount?** hledger is a single binary with friendly CSV import rules and fast reports; Beancount is Python-based, stricter by default (accounts must be opened before use) and has a popular web interface called Fava. Both read plain text and both are free and open source. Pick hledger if you want to be running in ten minutes, Beancount if you want to write Python importers. Either way, put the journal in a private Git repository. *(The Pro Enough Guide to Git & GitHub covers that.)*
