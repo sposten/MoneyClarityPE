@@ -1915,7 +1915,7 @@ The best candidates are services with competitors and promotional pricing:
 1. **Cancel the way you signed up**, if possible: in the app store's subscription settings for app subscriptions, or in the account settings online.
 2. **Get a confirmation** (email or screenshot) and file it. If a charge appears after you cancelled, that confirmation is your evidence.
 3. **Watch for "pause" vs. "cancel".** Pauses usually restart automatically.
-4. **If a company won't let you cancel**, dispute the next charge with your card issuer (your card agreement and the Fair Credit Billing Act give you dispute rights for billing errors), and report the company to the FTC at ReportFraud.ftc.gov and to your state attorney general.
+4. **If a company won't let you cancel**, act through your bank or card issuer and report the company to the FTC at ReportFraud.ftc.gov and to your state attorney general. For a **credit card**, dispute the charge in writing within 60 days of the statement under the Fair Credit Billing Act (which covers credit cards, not debit cards). For recurring **debit card or bank-account (ACH)** charges, federal law (the Electronic Fund Transfer Act / Regulation E) gives you the right to **stop payment** on a preauthorized transfer by notifying your bank orally or in writing at least **3 business days** before the scheduled date (the bank may ask for written confirmation within 14 days of an oral request), and to revoke authorization for future debits.
 5. **Cancel before free trials convert**: set a calendar reminder the day you sign up, a couple of days before the trial ends.
 6. **Use virtual card numbers** (offered by some card issuers) for trials, so you can shut off the card number if a company won't stop billing.
 
