@@ -365,7 +365,7 @@ If something is wrong (a debt that isn't yours, a balance that's paid, a late pa
 1. **Gather evidence**: a statement showing payment, a letter, a receipt.
 2. **Dispute with each bureau that shows the error**, online or by mail. Be specific about which item and why it's wrong, and attach copies (never originals).
 3. **Also dispute with the company that reported it** (the "furnisher"), in writing.
-4. The bureau generally has 30 days to investigate (sometimes a bit longer if you send more information). Keep copies of everything and note dates in your call log.
+4. The bureau generally has 30 days to investigate—up to **45 days** if you send additional information during the investigation or if the dispute follows a free annual report obtained under federal law—and must send you the written results within 5 business days after finishing. Keep copies of everything and note dates in your call log.
 5. If an error isn't fixed, you can file a complaint with the CFPB.
 
 Accurate negative information can't be removed early just because you ask, and nobody can legally do it for a fee. Most negative items, like late payments and collections, can generally stay for up to seven years; that's in the law, not up to anyone's discretion.
